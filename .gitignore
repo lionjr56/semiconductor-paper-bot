@@ -1,0 +1,13 @@
+# 비밀 키
+gemini_key.txt
+
+# 수집한 자료와 임베딩 (용량·저작권 때문에 올리지 않음)
+data/
+*.pdf
+*.npy
+*.jsonl
+
+# 실행 환경과 로그
+.venv/
+__pycache__/
+bot_log.txt
